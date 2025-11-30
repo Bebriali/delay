@@ -4,11 +4,15 @@
 ### файлы заготовок
 В репозитории находятся файлы, необходимые для производства корпуса и платы.
 
-![принципиальная схема](https://github.com/Bebriali/delay/blob/main/плата/схема/принципиальная_схема.png)
-![разводка](https://github.com/Bebriali/delay/blob/main/плата/разводка/разводка.png)
 
 Файлы 3D модели корпуса в разных форматах: .sldrt и .step - выберите удобный вам.
+![разводка](https://github.com/Bebriali/delay/blob/main/корпус/top.jpg)
+![разводка](https://github.com/Bebriali/delay/blob/main/корпус/bottom.jpg)
+
+
 Файлы платы (принципиальная схема и ее разводнка) экспортированы в формате .dxf.
+![принципиальная схема](https://github.com/Bebriali/delay/blob/main/плата/схема/принципиальная_схема.png)
+![разводка](https://github.com/Bebriali/delay/blob/main/плата/разводка/разводка.png)
 
 ### методичка
 В папке "плата" находится методичка по травлению плат
